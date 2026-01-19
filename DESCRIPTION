@@ -1,0 +1,18 @@
+Package: ggiraphExtra
+Title: Extra Interactive Features for 'ggiraph'
+Version: 0.0.1
+Authors@R: c(
+    person(given = "Guangchuang", family = "Yu",        email = "guangchuangyu@gmail.com",   role  = c("aut", "cre", "cph"), comment = c(ORCID = "0000-0002-6485-8781")),
+    person(given = "Tian",        family = "Yang",      email = "yangtian321@qq.com",   role  = "ctb")
+	)
+Description: Provides additional interactive capabilities for 'ggiraph' plots via custom JavaScript injection, such as rich text popups.
+License: Artistic-2.0
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    ggiraph,
+    htmlwidgets,
+    jsonlite
+Suggests: 
+    ggplot2
